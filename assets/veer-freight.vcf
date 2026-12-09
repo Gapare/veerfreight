@@ -1,8 +1,11 @@
 BEGIN:VCARD
 VERSION:3.0
 N:;Veer Freight Private;;;
-FN:Veer Freight Private
-X-WA-BIZ-NAME:forwarding@Veer Freight
-X-WA-BIZ-DESCRIPTION:Customs Clearing. Freight Forwarding. Warehousing.
-TEL;waid=263715039428:+263 71 503 9428
+FN:Veer-Freight (Private) Limited
+ORG:Veer-Freight (Private) Limited
+EMAIL;type=INTERNET,WORK:forwarding@veerfreight.co.zw
+URL:https://veerfreight.co.zw
+TEL;type=WORK,VOICE,waid=263715039428:+263 71 503 9428
+ADR;type=WORK:;;;;;;Zimbabwe
+NOTE:Customs Clearing. Freight Forwarding. Warehousing. ISO 9001:2015 certified. Megafest 2026 Outstanding Transport Logistics & Supply Chain Company of the Year.
 END:VCARD
