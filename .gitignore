@@ -1,3 +1,10 @@
 node_modules/
 .vercel
 .DS_Store
+
+# Raw source files (originals kept locally, not published)
+Veer Freight Private.vcf
+Veer-Freight (Private) Limited  ISO 9001.2015.pdf
+Veer-Freight Private Limited Logo (1).png
+WhatsApp Audio*
+WhatsApp Image*
